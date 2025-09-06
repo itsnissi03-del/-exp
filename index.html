@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Resume Screener</title>
+  <link rel="stylesheet" href="smart-resume.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Smart Resume Screener</h1>
+      <p>Upload resumes and let AI do the screening</p>
+    </header>
+
+    <section class="upload-section">
+      <form id="resumeForm">
+        <label for="resumeInput">Select Resume File:</label>
+        <input type="file" id="resumeInput" accept=".pdf,.doc,.docx" required />
+        <button type="submit">Screen Resume</button>
+      </form>
+    </section>
+
+    <section class="results-section">
+      <h2>Screening Results</h2>
+      <ul id="resultsList">
+        <!-- AI screening results will be displayed here -->
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
